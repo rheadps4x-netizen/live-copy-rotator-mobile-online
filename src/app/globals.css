@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(16, 185, 129, 0.18), transparent 30%),
+    radial-gradient(circle at 80% 10%, rgba(249, 115, 22, 0.16), transparent 26%),
+    #0b0f17;
+  color: #f8fafc;
+}
+
+textarea,
+input,
+select {
+  font: inherit;
+}
+
+::selection {
+  background: #34d399;
+  color: #052e2b;
+}
